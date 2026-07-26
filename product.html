@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase | Product Details</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <h2>🛍 ShopEase</h2>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li>
+                <a href="cart.html">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Cart
+                    <span id="cart-count">0</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+</header>
+
+<section class="popular">
+
+    <h2>Product Details</h2>
+
+    <div id="product-details" class="product-container"></div>
+
+</section>
+
+<footer>
+
+    <div class="footer-content">
+
+        <h2>ShopEase</h2>
+
+        <p>Your One Stop Online Shopping Destination.</p>
+
+        <div class="social-icons">
+
+            <a href="#"><i class="fab fa-facebook"></i></a>
+
+            <a href="#"><i class="fab fa-instagram"></i></a>
+
+            <a href="#"><i class="fab fa-twitter"></i></a>
+
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+
+        </div>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 ShopEase. All Rights Reserved.
+    </p>
+
+</footer>
+
+<script>
+
+const cartCount = document.getElementById("cart-count");
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+cartCount.textContent = cart.length;
+
+async function loadProduct() {
+
+    const params = new URLSearchParams(window.location.search);
+    const id = Number(params.get("id"));
+
+    const response = await fetch("data/products.json");
+    const products = await response.json();
+
+    const product = products.find(item => item.id === id);
+
+    const container = document.getElementById("product-details");
+
+    if (!product) {
+        container.innerHTML = "<h2>Product Not Found</h2>";
+        return;
+    }
+
+    container.innerHTML = `
+        <div class="product-card">
+
+            <img src="${product.image}" alt="${product.name}">
+
+            <div class="product-info">
+
+                <h2>${product.name}</h2>
+
+                <p><strong>Category:</strong> ${product.category}</p>
+
+                <p style="margin:15px 0;">
+                    ${product.description}
+                </p>
+
+                <h3 class="price">
+                    ₹${product.price.toLocaleString()}
+                </h3>
+
+                <button onclick="addToCart(${product.id})">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+    `;
+}
+
+async function addToCart(id) {
+
+    const response = await fetch("data/products.json");
+    const products = await response.json();
+
+    const product = products.find(item => item.id === id);
+
+    cart.push(product);
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    cartCount.textContent = cart.length;
+
+    alert("Product added to cart!");
+}
+
+loadProduct();
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Apple iPhone 15",
+    "category": "Mobiles",
+    "price": 79999,
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600",
+    "description": "Apple iPhone 15 with A16 Bionic chip, Super Retina XDR display, and advanced dual-camera system."
+  },
+  {
+    "id": 2,
+    "name": "Samsung Galaxy S24",
+    "category": "Mobiles",
+    "price": 74999,
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600",
+    "description": "Samsung Galaxy S24 featuring AI-powered performance, Dynamic AMOLED display, and pro-grade camera."
+  },
+  {
+    "id": 3,
+    "name": "HP Pavilion Laptop",
+    "category": "Laptops",
+    "price": 68999,
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600",
+    "description": "HP Pavilion with Intel Core i5 processor, 16GB RAM, 512GB SSD, and Full HD display."
+  },
+  {
+    "id": 4,
+    "name": "ASUS TUF Gaming F15",
+    "category": "Laptops",
+    "price": 78999,
+    "image": "https://images.unsplash.com/photo-1517336714739-489689fd1ca8?w=600",
+    "description": "Gaming laptop with Intel Core i7 processor, RTX graphics, 144Hz display, and RGB keyboard."
+  },
+  {
+    "id": 5,
+    "name": "Sony WH-1000XM5",
+    "category": "Headphones",
+    "price": 29999,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600",
+    "description": "Premium wireless noise-cancelling headphones with exceptional sound quality."
+  },
+  {
+    "id": 6,
+    "name": "Boat Rockerz 550",
+    "category": "Headphones",
+    "price": 2499,
+    "image": "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=600",
+    "description": "Wireless over-ear headphones with immersive sound and long battery life."
+  },
+  {
+    "id": 7,
+    "name": "Apple Watch Series 9",
+    "category": "Smartwatch",
+    "price": 42999,
+    "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=600",
+    "description": "Advanced smartwatch with health tracking, fitness monitoring, and GPS."
+  },
+  {
+    "id": 8,
+    "name": "Noise ColorFit Pro 5",
+    "category": "Smartwatch",
+    "price": 4499,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600",
+    "description": "Stylish smartwatch featuring AMOLED display, Bluetooth calling, and health monitoring."
+  }
+]

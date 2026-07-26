@@ -1,0 +1,318 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7fb;
+    color:#333;
+}
+
+header{
+    width:100%;
+    background:#fff;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+.logo h2{
+    color:#2563eb;
+    font-size:30px;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#222;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav ul li a:hover,
+.active{
+    color:#2563eb;
+}
+
+#cart-count{
+    background:red;
+    color:#fff;
+    padding:2px 7px;
+    border-radius:50%;
+    font-size:12px;
+    margin-left:5px;
+}
+
+.hero{
+    width:100%;
+    min-height:90vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:60px 8%;
+    gap:50px;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h1{
+    font-size:55px;
+    margin-bottom:20px;
+    color:#111827;
+}
+
+.hero-text p{
+    font-size:18px;
+    line-height:1.8;
+    color:#555;
+    margin-bottom:35px;
+}
+
+.btn{
+    display:inline-block;
+    background:#2563eb;
+    color:#fff;
+    text-decoration:none;
+    padding:14px 35px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#1e40af;
+}
+
+.hero-image{
+    flex:1;
+}
+
+.hero-image img{
+    width:100%;
+    border-radius:20px;
+}
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    padding:60px 8%;
+}
+
+.feature-box{
+    background:#fff;
+    text-align:center;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.feature-box:hover{
+    transform:translateY(-10px);
+}
+
+.feature-box i{
+    font-size:45px;
+    color:#2563eb;
+    margin-bottom:20px;
+}
+
+.feature-box h3{
+    margin-bottom:12px;
+}
+
+.popular{
+    padding:70px 8%;
+}
+
+.popular h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:38px;
+}
+
+.product-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.product-card{
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.product-card:hover{
+    transform:translateY(-8px);
+}
+
+.product-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.product-info{
+    padding:20px;
+}
+
+.product-info h3{
+    margin-bottom:10px;
+}
+
+.price{
+    color:#2563eb;
+    font-size:22px;
+    font-weight:700;
+    margin:15px 0;
+}
+
+.product-info button{
+    width:100%;
+    border:none;
+    background:#2563eb;
+    color:#fff;
+    padding:12px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.product-info button:hover{
+    background:#1e40af;
+}
+
+.newsletter{
+    padding:70px 8%;
+    text-align:center;
+    background:#2563eb;
+    color:#fff;
+}
+
+.newsletter h2{
+    font-size:35px;
+    margin-bottom:15px;
+}
+
+.newsletter p{
+    margin-bottom:25px;
+}
+
+.newsletter input{
+    width:320px;
+    max-width:90%;
+    padding:14px;
+    border:none;
+    border-radius:8px;
+}
+
+.newsletter button{
+    padding:14px 25px;
+    border:none;
+    background:#111827;
+    color:#fff;
+    border-radius:8px;
+    cursor:pointer;
+    margin-left:10px;
+}
+
+footer{
+    background:#111827;
+    color:#fff;
+    text-align:center;
+    padding:40px 8%;
+}
+
+.footer-content h2{
+    margin-bottom:15px;
+}
+
+.social-icons{
+    margin-top:20px;
+}
+
+.social-icons a{
+    color:#fff;
+    margin:0 10px;
+    font-size:22px;
+    transition:.3s;
+}
+
+.social-icons a:hover{
+    color:#3b82f6;
+}
+
+.copyright{
+    margin-top:25px;
+    font-size:14px;
+}
+
+@media(max-width:992px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.features{
+    grid-template-columns:1fr;
+}
+
+}
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:15px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero-text h1{
+    font-size:38px;
+}
+
+.newsletter input{
+    width:100%;
+    margin-bottom:15px;
+}
+
+.newsletter button{
+    width:100%;
+    margin-left:0;
+}
+
+.popular h2{
+    font-size:30px;
+}
+
+}

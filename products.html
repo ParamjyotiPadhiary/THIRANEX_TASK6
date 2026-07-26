@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase | Products</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <h2>🛍 ShopEase</h2>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="products.html" class="active">Products</a></li>
+
+            <li>
+                <a href="cart.html">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Cart
+                    <span id="cart-count">0</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+</header>
+
+<section class="popular">
+
+    <h2>All Products</h2>
+
+    <div style="display:flex; gap:15px; flex-wrap:wrap; justify-content:center; margin-bottom:30px;">
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search products..."
+            style="padding:12px;width:300px;border:1px solid #ccc;border-radius:8px;">
+
+        <select
+            id="category"
+            style="padding:12px;border:1px solid #ccc;border-radius:8px;">
+
+            <option>All</option>
+            <option>Mobiles</option>
+            <option>Laptops</option>
+            <option>Headphones</option>
+            <option>Smartwatch</option>
+
+        </select>
+
+    </div>
+
+    <div id="products-container" class="product-container">
+
+    </div>
+
+</section>
+
+<footer>
+
+    <div class="footer-content">
+
+        <h2>ShopEase</h2>
+
+        <p>Your One Stop Online Shopping Destination.</p>
+
+        <div class="social-icons">
+
+            <a href="#"><i class="fab fa-facebook"></i></a>
+
+            <a href="#"><i class="fab fa-instagram"></i></a>
+
+            <a href="#"><i class="fab fa-twitter"></i></a>
+
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+
+        </div>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 ShopEase. All Rights Reserved.
+    </p>
+
+</footer>
+
+<script src="js/products.js"></script>
+
+</body>
+</html>
